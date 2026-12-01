@@ -1,10 +1,14 @@
-# Computer Networks Notes - Last Minute Revision :white_check_mark: 
+# Computer Networks — One-Shot Revision
 
-Here we have last minute revision notes of Computer Network. These questions will familiarize you with the most important computer network concepts and help you ace your job interviews :raised_hands:
+Network fundamentals, addressing, HTTP/HTTPS, OSI and TCP/IP, and connection establishment.
 
----
-⭐ **Give a star to this repository and follow me for more of such content!**
----
+This free revision resource is intended for developers refreshing fundamentals and preparing for technical interviews. Use it as a starting point, then practise examples and consult authoritative documentation for details.
+
+## How to use this resource
+
+- Read the relevant sections in order, or use GitHub's outline to navigate.
+- Explain each concept in your own words and practise with examples.
+- Revisit the topics you find difficult before your next interview.
 
 ## Most Asked Computer Network Interview Questions
 
@@ -183,30 +187,19 @@ It is a compressed version of the OSI model with only 4 layers. It stands for Tr
 - Server has a web server like Apache, IIS running that handles incoming HTTP request and sends an HTTP response.
 - Browser receives the HTTP response and renders the content.
 
----
 
-### Thanks for Reading 
+## Related revision notes
 
-<img src="/assets/images/save.png" width="600" height="200">
-
----
-
-## Sponsor
-
-If you find this helpful, consider supporting me:
-
-
----
+[Operating Systems](https://github.com/minianon/1Shot-OS) · [Database Management Systems](https://github.com/minianon/1Shot-DBMS) · [SQL](https://github.com/minianon/1Shot-SQL) · [Object-Oriented Programming](https://github.com/minianon/1Shot-OOPS)
 
 ## License
-- This project is licensed under the [MIT License](LICENSE).
 
----
+See [LICENSE](LICENSE).
 
-## Stay Connected!
+## About the maintainer
 
-Follow me for more 1-shot revisions and tips to crack jobs & internships like this! 
+I'm [Tushar Bhardwaj](https://minianon.in), known online as Mini Anon. I share developer resources, build products, and mentor developers.
 
-**Find me everywhere →** [link.minianon.in/tusharbhardwaj](https://link.minianon.in/tusharbhardwaj)
+[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
 
-If my work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon).
+[Learning resources and mentorship](https://topmate.io/tusharbhardwaj) · [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon)
